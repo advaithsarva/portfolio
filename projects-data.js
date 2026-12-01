@@ -1,4 +1,4 @@
-/* 39 Projects - Advaith Narayana Sarva */
+/* 37 Projects - Advaith Narayana Sarva */
 window.ALL_PROJECTS = [
   {
     "title": "The Sentinel Grid",
@@ -771,61 +771,26 @@ window.ALL_PROJECTS = [
   {
     "title": "ZERO",
     "category": "In Progress",
-    "tagline": "Git remembers the code. ZERO remembers everything around it.",
-    "card": "Checks every change against your team's written rules before it's committed, and keeps the who, why and what-was-decided right next to the code.",
-    "tags": [
-      "Node.js",
-      "VS Code Extension",
-      "Git",
-      "LLM"
-    ],
-    "stats": "1 engine for terminal and editor · 0 runtime dependencies · pre-release",
-    "overview": "Git tells you what changed. ZERO tells you who changed it, why, under which rules, and what was assumed. Some checks are plain logic (secrets, tests, ownership), and one has a model read your team's own instructions. It runs as a CLI and as a VS Code panel.",
-    "highlights": [
-      "**Records live in your repo** as markdown, so they travel with git.",
-      "**Built for teams:** a pre-push gate, code ownership and access roles."
-    ],
-    "honest": "Pre-release, not published yet.",
-    "links": "Private repo",
-    "slug": "zero-code-review"
-  },
-  {
-    "title": "Zero",
-    "category": "In Progress",
-    "tagline": "An AI that lives on your cursor.",
-    "card": "A small robot that follows your cursor and understands what's under it (buttons, text fields, menus) in any Windows app. It's the first step toward an assistant that works right on your screen.",
-    "tags": [
-      "Electron",
-      "Node.js",
-      "Windows UI Automation"
-    ],
-    "stats": "8 ms cursor follow · 7 interaction types detected · early stage",
-    "overview": "Not a chatbot, not a sidebar: a layer that sits on your cursor. It already sees what you point at, including the element's name, type, app and what you can do with it. Next it learns to act, and to teach you how it did it.",
-    "highlights": [
-      "**It can already see:** it reads the UI element under the cursor twice a second.",
-      "**Stays out of your way:** clicks pass straight through it."
-    ],
-    "honest": "Early stage. It sees but doesn't act yet.",
-    "links": "Private repo",
-    "slug": "zero-cursor-agent"
-  },
-  {
-    "title": "zero-01",
-    "category": "In Progress",
-    "tagline": "Building a language model from the first token up.",
-    "card": "A language model built from scratch, from tokenizer to training loop. The research and design are done, and training is next.",
+    "tagline": "My largest project, private until release: a language model built from the first token up.",
+    "card": "A private research platform I haven't released yet. At its centre is zero-01, a language model I'm writing from scratch, with the data, training, evaluation and developer tools built around it.",
     "tags": [
       "Python",
       "PyTorch",
       "LLM",
-      "In Progress"
+      "Research",
+      "Node.js"
     ],
-    "stats": "Design stage · model size decided after a benchmark sweep",
-    "overview": "To really understand LLMs, build one. Every piece will be written by hand and measured, starting with the tokenizer and training on Colab.",
-    "highlights": [],
-    "honest": "No code yet. Don't feature it until there's a trained checkpoint.",
+    "stats": "Private · pre-release · 1,110 unit tests on the model code",
+    "overview": "Most AI work today starts from someone else's model. ZERO starts from nothing: the tokenizer, the model, the training loop, inference, evaluation and the fine-tuning stages (SFT, DPO, GRPO) are all written and tested here. Before zero-01 is trained at full size, an architecture study rebuilds 20 lab designs at the same 150M size and trains them on the same data, so the results, not guesses, choose zero-01's design.",
+    "highlights": [
+      "**Why it matters:** it's how I learn what actually makes a language model work, by building each part and measuring it instead of calling an API.",
+      "**The whole pipeline runs under test:** tokenizer to fine-tuning, with 1,110 unit tests passing.",
+      "**Design by experiment:** 20 architectures, same size, same data, same budget, compared before committing to one.",
+      "**Built around the model:** a synthetic reasoning-data generator with checked answers, a rule engine that reviews every commit, a coding-agent CLI and a desktop companion, all part of ZERO."
+    ],
+    "honest": "Private and not released yet. The first GPU training runs are next, so there are no model results to show; I'll publish them with the release.",
     "links": "Private repo",
-    "slug": "zero-01"
+    "slug": "zero"
   },
   {
     "title": "Eval Gap Research",

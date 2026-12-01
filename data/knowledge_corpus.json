@@ -24,7 +24,7 @@
       "Profile",
       "Summary"
     ],
-    "stats": "39 projects (34 public on GitHub) \u00b7 3.47 SMU CGPA \u00b7 8.69 Woxsen CGPA",
+    "stats": "37 projects (34 public on GitHub) \u00b7 3.47 SMU CGPA \u00b7 8.69 Woxsen CGPA",
     "slug": "bio",
     "content": "Advaith Narayana Sarva is a Gen AI engineer who builds retrieval systems, autonomous agents and systems from scratch, and measures each one against a baseline. His work includes a hybrid BM25 + dense retrieval system, a decoder-only transformer written in plain PyTorch, a TCP stack, a mini database engine, and agents that report what they could not verify. He is looking for Gen AI engineering internships and full-time roles."
   },
@@ -278,9 +278,9 @@
       "Open Source",
       "advaithsarva"
     ],
-    "stats": "39 projects \u00b7 34 public repositories",
+    "stats": "37 projects \u00b7 34 public repositories",
     "slug": "repositories",
-    "content": "Advaith's portfolio lists 39 projects; 34 are public repositories on GitHub (github.com/advaithsarva) and 5 are private or not yet published. Categories: AI Agents (9), NLP & RAG (8), Systems from Scratch (6), ML & Data (5), Full-Stack (6), In Progress (4), plus the IBM hackathon project. Featured public repositories include ibm-hackathon, media-nlp-pipeline, graph-rag-knowledge-system, autonomous-performance-agent and fact-checking-agent."
+    "content": "Advaith's portfolio lists 37 projects; 34 are public repositories on GitHub (github.com/advaithsarva) and 5 are private or not yet published. Categories: AI Agents (9), NLP & RAG (8), Systems from Scratch (6), ML & Data (5), Full-Stack (6), In Progress (4), plus the IBM hackathon project. Featured public repositories include ibm-hackathon, media-nlp-pipeline, graph-rag-knowledge-system, autonomous-performance-agent and fact-checking-agent."
   },
   {
     "id": "proj-agentic-ai-foundations",
@@ -1339,89 +1339,36 @@
     "content": "Transformer from Scratch (Systems from Scratch): \"Every layer of a GPT-style model, written by hand and proven correct.\". \"From scratch\" usually means \"trust me.\" Here it's tested: attention, LayerNorm and GELU are all hand-written and checked against the built-ins they replace. Training data with a known entropy gives the loss a hard floor to aim at. Key highlights: **Proved it can't cheat:** a causality test is shown to catch a deliberately leaky model. **Published three experiments that failed,** including a copy task stuck at chance. **A six-way ablation found nothing,** and the write-up explains exactly why. Honest limitation/tradeoff: On the simplest data, a counting model is optimal and edges out the transformer. Verified metrics: 1e-5 match to PyTorch \u00b7 1.0059\u00d7 the theoretical best \u00b7 19 tests."
   },
   {
-    "id": "proj-zero-01",
-    "type": "project",
-    "name": "zero-01",
-    "category": "In Progress",
-    "technologies": [
-      "Python",
-      "PyTorch",
-      "LLM",
-      "In Progress"
-    ],
-    "date": "2025 - 2026",
-    "source": "projects/zero-01.html",
-    "section": "Engineering Repositories",
-    "github_url": "",
-    "demo_url": "project.html?id=zero-01",
-    "tags": [
-      "Python",
-      "PyTorch",
-      "LLM",
-      "In Progress",
-      "zero-01",
-      "In Progress",
-      "zero-01"
-    ],
-    "stats": "Design stage \u00b7 model size decided after a benchmark sweep",
-    "slug": "zero-01",
-    "content": "zero-01 (In Progress): \"Building a language model from the first token up.\". To really understand LLMs, build one. Every piece will be written by hand and measured, starting with the tokenizer and training on Colab. Key highlights:  Honest limitation/tradeoff: No code yet. Don't feature it until there's a trained checkpoint. Verified metrics: Design stage \u00b7 model size decided after a benchmark sweep."
-  },
-  {
-    "id": "proj-zero-code-review",
+    "id": "proj-zero",
     "type": "project",
     "name": "ZERO",
     "category": "In Progress",
     "technologies": [
-      "Node.js",
-      "VS Code Extension",
-      "Git",
-      "LLM"
-    ],
-    "date": "2025 - 2026",
-    "source": "projects/zero-code-review.html",
-    "section": "Engineering Repositories",
-    "github_url": "",
-    "demo_url": "project.html?id=zero-code-review",
-    "tags": [
-      "Node.js",
-      "VS Code Extension",
-      "Git",
+      "Python",
+      "PyTorch",
       "LLM",
-      "ZERO",
-      "In Progress",
-      "zero-code-review"
-    ],
-    "stats": "1 engine for terminal and editor \u00b7 0 runtime dependencies \u00b7 pre-release",
-    "slug": "zero-code-review",
-    "content": "ZERO (In Progress): \"Git remembers the code. ZERO remembers everything around it.\". Git tells you what changed. ZERO tells you who changed it, why, under which rules, and what was assumed. Some checks are plain logic (secrets, tests, ownership), and one has a model read your team's own instructions. It runs as a CLI and as a VS Code panel. Key highlights: **Records live in your repo** as markdown, so they travel with git. **Built for teams:** a pre-push gate, code ownership and access roles. Honest limitation/tradeoff: Pre-release, not published yet. Verified metrics: 1 engine for terminal and editor \u00b7 0 runtime dependencies \u00b7 pre-release."
-  },
-  {
-    "id": "proj-zero-cursor-agent",
-    "type": "project",
-    "name": "Zero",
-    "category": "In Progress",
-    "technologies": [
-      "Electron",
-      "Node.js",
-      "Windows UI Automation"
+      "Research",
+      "Node.js"
     ],
     "date": "2025 - 2026",
-    "source": "projects/zero-cursor-agent.html",
+    "source": "projects/zero.html",
     "section": "Engineering Repositories",
     "github_url": "",
-    "demo_url": "project.html?id=zero-cursor-agent",
+    "demo_url": "project.html?id=zero",
     "tags": [
-      "Electron",
+      "Python",
+      "PyTorch",
+      "LLM",
+      "Research",
       "Node.js",
-      "Windows UI Automation",
-      "Zero",
-      "In Progress",
-      "zero-cursor-agent"
+      "ZERO",
+      "zero-01",
+      "private",
+      "unreleased"
     ],
-    "stats": "8 ms cursor follow \u00b7 7 interaction types detected \u00b7 early stage",
-    "slug": "zero-cursor-agent",
-    "content": "Zero (In Progress): \"An AI that lives on your cursor.\". Not a chatbot, not a sidebar: a layer that sits on your cursor. It already sees what you point at, including the element's name, type, app and what you can do with it. Next it learns to act, and to teach you how it did it. Key highlights: **It can already see:** it reads the UI element under the cursor twice a second. **Stays out of your way:** clicks pass straight through it. Honest limitation/tradeoff: Early stage. It sees but doesn't act yet. Verified metrics: 8 ms cursor follow \u00b7 7 interaction types detected \u00b7 early stage."
+    "stats": "Private \u00b7 pre-release \u00b7 1,110 unit tests on the model code",
+    "slug": "zero",
+    "content": "ZERO (In Progress, private, not released yet): \"My largest project, private until release: a language model built from the first token up.\". A private research platform I haven't released yet. At its centre is zero-01, a language model I'm writing from scratch, with the data, training, evaluation and developer tools built around it. Most AI work today starts from someone else's model. ZERO starts from nothing: the tokenizer, the model, the training loop, inference, evaluation and the fine-tuning stages (SFT, DPO, GRPO) are all written and tested here. Before zero-01 is trained at full size, an architecture study rebuilds 20 lab designs at the same 150M size and trains them on the same data, so the results, not guesses, choose zero-01's design. Key highlights: Why it matters: it's how I learn what actually makes a language model work, by building each part and measuring it instead of calling an API. The whole pipeline runs under test: tokenizer to fine-tuning, with 1,110 unit tests passing. Design by experiment: 20 architectures, same size, same data, same budget, compared before committing to one. Built around the model: a synthetic reasoning-data generator with checked answers, a rule engine that reviews every commit, a coding-agent CLI and a desktop companion, all part of ZERO. Honest limitation/tradeoff: Private and not released yet. The first GPU training runs are next, so there are no model results to show; I'll publish them with the release. Verified metrics: Private \u00b7 pre-release \u00b7 1,110 unit tests on the model code."
   },
   {
     "id": "research-eval-gap",

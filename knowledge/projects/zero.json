@@ -1,0 +1,32 @@
+{
+  "id": "proj-zero",
+  "type": "project",
+  "name": "ZERO",
+  "category": "In Progress",
+  "technologies": [
+    "Python",
+    "PyTorch",
+    "LLM",
+    "Research",
+    "Node.js"
+  ],
+  "date": "2025 - 2026",
+  "source": "projects/zero.html",
+  "section": "Engineering Repositories",
+  "github_url": "",
+  "demo_url": "project.html?id=zero",
+  "tags": [
+    "Python",
+    "PyTorch",
+    "LLM",
+    "Research",
+    "Node.js",
+    "ZERO",
+    "zero-01",
+    "private",
+    "unreleased"
+  ],
+  "stats": "Private \u00b7 pre-release \u00b7 1,110 unit tests on the model code",
+  "slug": "zero",
+  "content": "ZERO (In Progress, private, not released yet): \"My largest project, private until release: a language model built from the first token up.\". A private research platform I haven't released yet. At its centre is zero-01, a language model I'm writing from scratch, with the data, training, evaluation and developer tools built around it. Most AI work today starts from someone else's model. ZERO starts from nothing: the tokenizer, the model, the training loop, inference, evaluation and the fine-tuning stages (SFT, DPO, GRPO) are all written and tested here. Before zero-01 is trained at full size, an architecture study rebuilds 20 lab designs at the same 150M size and trains them on the same data, so the results, not guesses, choose zero-01's design. Key highlights: Why it matters: it's how I learn what actually makes a language model work, by building each part and measuring it instead of calling an API. The whole pipeline runs under test: tokenizer to fine-tuning, with 1,110 unit tests passing. Design by experiment: 20 architectures, same size, same data, same budget, compared before committing to one. Built around the model: a synthetic reasoning-data generator with checked answers, a rule engine that reviews every commit, a coding-agent CLI and a desktop companion, all part of ZERO. Honest limitation/tradeoff: Private and not released yet. The first GPU training runs are next, so there are no model results to show; I'll publish them with the release. Verified metrics: Private \u00b7 pre-release \u00b7 1,110 unit tests on the model code."
+}

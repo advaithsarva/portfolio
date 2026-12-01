@@ -136,9 +136,9 @@ EVAL_QUESTIONS = [
     {
         "id": "eval-17",
         "category": "project_retrieval",
-        "question": "What is the Zero Code Review Agent?",
-        "expected_facts": ["review", "static", "AST", "pull request"],
-        "target_doc_id": "proj-zero-code-review"
+        "question": "What is ZERO, the private project?",
+        "expected_facts": ["private", "language model", "from scratch", "release"],
+        "target_doc_id": "proj-zero"
     },
     {
         "id": "eval-18",

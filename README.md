@@ -2,12 +2,12 @@
 
 Portfolio site for Advaith Narayana Sarva, styled as a 1920s newspaper. Live at https://advaithsarva.github.io/portfolio/.
 
-It lists 39 projects. 34 are public repositories under [github.com/advaithsarva](https://github.com/advaithsarva); the other 5 are private or not published yet, and their pages say so.
+It lists 37 projects. 34 are public repositories under [github.com/advaithsarva](https://github.com/advaithsarva); the other 5 are private or not published yet, and their pages say so.
 
 ## What's on the site
 
 - **Front page** (`index.html`): profile, three featured projects, the Preventvital audit, a skills index, a small terminal, and the "Archive Detective" chat box.
-- **Technology Desk** (`projects.html`): all 39 projects, filterable by category and technology. Each card opens `project.html?id=<slug>`.
+- **Technology Desk** (`projects.html`): all 37 projects, filterable by category and technology. Each card opens `project.html?id=<slug>`.
 - **Career Record** (`resume.html`): the résumé as a web page, plus a printable PDF in `assets/`.
 
 The site is static, with no build step and no server code. Open `index.html` through any static server:

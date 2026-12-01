@@ -2,14 +2,14 @@
   "summary": {
     "total_questions": 48,
     "evaluated_with_target": 43,
-    "recall_at_1": 44.19,
-    "recall_at_3": 67.44,
-    "recall_at_5": 74.42,
-    "mean_reciprocal_rank_mrr": 0.563,
-    "factual_accuracy": 70.83,
+    "recall_at_1": 48.84,
+    "recall_at_3": 72.09,
+    "recall_at_5": 76.74,
+    "mean_reciprocal_rank_mrr": 0.603,
+    "factual_accuracy": 64.58,
     "hallucination_rate": 0.0,
-    "avg_pikachu_token_percentage": 0.61,
-    "avg_latency_ms": 1.7,
+    "avg_pikachu_token_percentage": 0.56,
+    "avg_latency_ms": 2.42,
     "status": "PASS - Meets all technical, factual, and personality criteria (< 10% Pikachu)"
   },
   "details": [
@@ -19,7 +19,7 @@
       "category": "exact_metric",
       "target": "achieve-ibm-sentinel",
       "hit_rank": 1,
-      "latency_ms": 0.0,
+      "latency_ms": 3.01,
       "facts_matched": [
         "0.9924",
         "ROC-AUC"
@@ -33,7 +33,7 @@
       "category": "exact_metric",
       "target": "proj-the-sentinel-grid",
       "hit_rank": 1,
-      "latency_ms": 1.57,
+      "latency_ms": 2.0,
       "facts_matched": [
         "314 automated checks",
         "0.9924"
@@ -47,7 +47,7 @@
       "category": "exact_metric",
       "target": "proj-autonomous-performance-agent",
       "hit_rank": null,
-      "latency_ms": 1.55,
+      "latency_ms": 2.52,
       "facts_matched": [
         "11.7x",
         "speedup"
@@ -61,7 +61,7 @@
       "category": "exact_metric",
       "target": "edu-smu",
       "hit_rank": 1,
-      "latency_ms": 2.37,
+      "latency_ms": 2.81,
       "facts_matched": [
         "3.47",
         "Saint Martin",
@@ -76,7 +76,7 @@
       "category": "exact_metric",
       "target": "edu-woxsen",
       "hit_rank": 1,
-      "latency_ms": 1.3,
+      "latency_ms": 2.13,
       "facts_matched": [
         "8.69",
         "Woxsen",
@@ -91,7 +91,7 @@
       "category": "exact_metric",
       "target": "proj-media-nlp-pipeline",
       "hit_rank": 1,
-      "latency_ms": 1.18,
+      "latency_ms": 3.28,
       "facts_matched": [
         "0.175",
         "1,000 words",
@@ -106,7 +106,7 @@
       "category": "exact_metric",
       "target": "proj-superbrain-mcp",
       "hit_rank": 1,
-      "latency_ms": 2.58,
+      "latency_ms": 1.0,
       "facts_matched": [
         "41",
         "MCP"
@@ -120,7 +120,7 @@
       "category": "exact_metric",
       "target": "exp-preventvital",
       "hit_rank": 1,
-      "latency_ms": 2.01,
+      "latency_ms": 2.0,
       "facts_matched": [
         "0.1%",
         "2.1%",
@@ -136,7 +136,7 @@
       "category": "exact_metric",
       "target": "research-eval-gap",
       "hit_rank": 2,
-      "latency_ms": 2.01,
+      "latency_ms": 2.78,
       "facts_matched": [
         "1.00",
         "0.31",
@@ -151,7 +151,7 @@
       "category": "exact_metric",
       "target": "proj-media-nlp-pipeline",
       "hit_rank": 1,
-      "latency_ms": 2.58,
+      "latency_ms": 2.01,
       "facts_matched": [
         "164",
         "tests"
@@ -164,13 +164,13 @@
       "question": "Tell me about the Hybrid Graph-RAG Knowledge System.",
       "category": "project_retrieval",
       "target": "proj-graph-rag-knowledge-system",
-      "hit_rank": 1,
-      "latency_ms": 1.75,
+      "hit_rank": 2,
+      "latency_ms": 2.0,
       "facts_matched": [
         "multi-hop"
       ],
       "pika_percentage": 0.17,
-      "answer_preview": "Pika! Graph RAG Knowledge System (NLP & RAG): Graph RAG Knowledge System (NLP & RAG): \"Answers the questions that take t..."
+      "answer_preview": "Pika! Multimodal Document Agent (AI Agents): Multimodal Document Agent (AI Agents): \"Give it any PDF. It works out how t..."
     },
     {
       "id": "eval-12",
@@ -178,11 +178,11 @@
       "category": "project_retrieval",
       "target": "proj-fact-checking-agent",
       "hit_rank": 1,
-      "latency_ms": 0.0,
+      "latency_ms": 2.0,
       "facts_matched": [
         "NLI"
       ],
-      "pika_percentage": 0.26,
+      "pika_percentage": 0.24,
       "answer_preview": "Pika! Fact-Checking Agent (AI Agents): Fact-Checking Agent (AI Agents): \"Paste an article. Get a verdict on every claim,..."
     },
     {
@@ -190,8 +190,8 @@
       "question": "Explain Advaith's Decoder-Only Transformer built from primitives.",
       "category": "project_retrieval",
       "target": "proj-transformer-from-scratch",
-      "hit_rank": null,
-      "latency_ms": 5.3,
+      "hit_rank": 1,
+      "latency_ms": 2.59,
       "facts_matched": [
         "PyTorch",
         "attention",
@@ -206,14 +206,11 @@
       "question": "What is the Multimodal Document Extraction Agent?",
       "category": "project_retrieval",
       "target": "proj-multimodal-document-agent",
-      "hit_rank": 4,
-      "latency_ms": 2.02,
-      "facts_matched": [
-        "OCR",
-        "documents"
-      ],
-      "pika_percentage": 0.22,
-      "answer_preview": "Pika! Document Data Extractor (Full-Stack): Document Data Extractor (Full-Stack): \"Drop in a document, get clean data ba..."
+      "hit_rank": null,
+      "latency_ms": 2.03,
+      "facts_matched": [],
+      "pika_percentage": 0.21,
+      "answer_preview": "Pika! Document Layout Intelligence (ML & Data): Document Layout Intelligence (ML & Data): \"Reads two-column PDFs in the ..."
     },
     {
       "id": "eval-15",
@@ -221,12 +218,12 @@
       "category": "project_retrieval",
       "target": "proj-iac-drift-agent",
       "hit_rank": 1,
-      "latency_ms": 0.0,
+      "latency_ms": 2.0,
       "facts_matched": [
         "drift",
         "IaC"
       ],
-      "pika_percentage": 0.25,
+      "pika_percentage": 0.29,
       "answer_preview": "Pika! IaC Drift Agent (AI Agents): IaC Drift Agent (AI Agents): \"Drift alerts you can actually trust.\". A plain diff rai..."
     },
     {
@@ -235,7 +232,7 @@
       "category": "project_retrieval",
       "target": "proj-the-sentinel-grid",
       "hit_rank": 1,
-      "latency_ms": 0.0,
+      "latency_ms": 2.0,
       "facts_matched": [
         "disaster",
         "Coimbatore"
@@ -245,29 +242,30 @@
     },
     {
       "id": "eval-17",
-      "question": "What is the Zero Code Review Agent?",
+      "question": "What is ZERO, the private project?",
       "category": "project_retrieval",
-      "target": "proj-zero-code-review",
-      "hit_rank": 2,
-      "latency_ms": 2.02,
+      "target": "proj-zero",
+      "hit_rank": 1,
+      "latency_ms": 2.0,
       "facts_matched": [
-        "AST"
+        "private",
+        "language model",
+        "from scratch",
+        "release"
       ],
-      "pika_percentage": 0.23,
-      "answer_preview": "Pika! Zero (In Progress): Zero (In Progress): \"An AI that lives on your cursor.\". Not a chatbot, not a sidebar: a layer ..."
+      "pika_percentage": 0.35,
+      "answer_preview": "Pika! ZERO (In Progress): ZERO (In Progress, private, not released yet): \"My largest project, private until release: a l..."
     },
     {
       "id": "eval-18",
       "question": "Tell me about the TCP Stack built from scratch.",
       "category": "project_retrieval",
       "target": "proj-tcp-stack-from-scratch",
-      "hit_rank": null,
-      "latency_ms": 2.02,
-      "facts_matched": [
-        "TCP"
-      ],
-      "pika_percentage": 0.31,
-      "answer_preview": "Pika! Personal Bio & Engineering Profile (Profile): Advaith Narayana Sarva is a Gen AI engineer who builds retrieval sys..."
+      "hit_rank": 5,
+      "latency_ms": 1.51,
+      "facts_matched": [],
+      "pika_percentage": 0.19,
+      "answer_preview": "Pika! Transformer from Scratch (Systems from Scratch): Transformer from Scratch (Systems from Scratch): \"Every layer of ..."
     },
     {
       "id": "eval-19",
@@ -275,7 +273,7 @@
       "category": "technology_search",
       "target": "proj-graph-rag-knowledge-system",
       "hit_rank": 2,
-      "latency_ms": 1.59,
+      "latency_ms": 2.01,
       "facts_matched": [
         "knowledge graph"
       ],
@@ -288,10 +286,10 @@
       "category": "technology_search",
       "target": "skill-ai-ml-nlp",
       "hit_rank": 4,
-      "latency_ms": 1.98,
+      "latency_ms": 2.01,
       "facts_matched": [],
-      "pika_percentage": 0.27,
-      "answer_preview": "Pika! zero-01 (In Progress): zero-01 (In Progress): \"Building a language model from the first token up.\". To really unde..."
+      "pika_percentage": 0.17,
+      "answer_preview": "Pika! ZERO (In Progress): ZERO (In Progress, private, not released yet): \"My largest project, private until release: a l..."
     },
     {
       "id": "eval-21",
@@ -299,7 +297,7 @@
       "category": "technology_search",
       "target": "proj-autonomous-performance-agent",
       "hit_rank": 3,
-      "latency_ms": 0.0,
+      "latency_ms": 2.0,
       "facts_matched": [
         "Autonomous Postgres Performance Agent"
       ],
@@ -312,7 +310,7 @@
       "category": "technology_search",
       "target": "skill-systems-backend",
       "hit_rank": 2,
-      "latency_ms": 3.41,
+      "latency_ms": 2.12,
       "facts_matched": [
         "Docker"
       ],
@@ -325,10 +323,10 @@
       "category": "technology_search",
       "target": "proj-superbrain-mcp",
       "hit_rank": null,
-      "latency_ms": 2.11,
+      "latency_ms": 2.0,
       "facts_matched": [],
-      "pika_percentage": 0.67,
-      "answer_preview": "Pika! Museum Collection Manager (Full-Stack): Museum Collection Manager (Full-Stack): \"A museum's collection online, wit..."
+      "pika_percentage": 0.35,
+      "answer_preview": "Pika! ZERO (In Progress): ZERO (In Progress, private, not released yet): \"My largest project, private until release: a l..."
     },
     {
       "id": "eval-24",
@@ -336,7 +334,7 @@
       "category": "technology_search",
       "target": "proj-agentic-terraform-drift-resolver",
       "hit_rank": null,
-      "latency_ms": 1.82,
+      "latency_ms": 3.22,
       "facts_matched": [
         "cloud"
       ],
@@ -349,23 +347,21 @@
       "category": "semantic_search",
       "target": "proj-graph-rag-knowledge-system",
       "hit_rank": 2,
-      "latency_ms": 0.0,
+      "latency_ms": 3.02,
       "facts_matched": [],
       "pika_percentage": 0.17,
-      "answer_preview": "Pika! Multimodal Document Agent (AI Agents): Multimodal Document Agent (AI Agents): \"Give it any PDF. It works out how t..."
+      "answer_preview": "Pika! Local PDF RAG (NLP & RAG): Local PDF RAG (NLP & RAG): \"Ask a 1,208-page textbook anything, and check every citatio..."
     },
     {
       "id": "eval-26",
       "question": "NLP projects",
       "category": "semantic_search",
       "target": "proj-media-nlp-pipeline",
-      "hit_rank": 5,
-      "latency_ms": 2.15,
-      "facts_matched": [
-        "Fact-Checking Agent"
-      ],
-      "pika_percentage": 0.68,
-      "answer_preview": "Pika! Fact-Checking Agent (AI Agents): Fact-Checking Agent (AI Agents): \"Paste an article. Get a verdict on every claim,..."
+      "hit_rank": 2,
+      "latency_ms": 3.16,
+      "facts_matched": [],
+      "pika_percentage": 0.66,
+      "answer_preview": "Pika! Telugu-English Code-Mix (NLP & RAG): Telugu-English Code-Mix (NLP & RAG): \"How people really text: half Telugu, ha..."
     },
     {
       "id": "eval-27",
@@ -373,7 +369,7 @@
       "category": "semantic_search",
       "target": "proj-the-sentinel-grid",
       "hit_rank": null,
-      "latency_ms": 2.01,
+      "latency_ms": 3.36,
       "facts_matched": [],
       "pika_percentage": 1.09,
       "answer_preview": "Pika! Personal Bio & Engineering Profile (Profile): Advaith Narayana Sarva is a Gen AI engineer who builds retrieval sys..."
@@ -383,27 +379,24 @@
       "question": "agent projects",
       "category": "semantic_search",
       "target": "skill-agents",
-      "hit_rank": 1,
-      "latency_ms": 2.52,
-      "facts_matched": [
-        "SuperBrain MCP",
-        "Fact-Checking Agent"
-      ],
-      "pika_percentage": 0.26,
-      "answer_preview": "Pika! Autonomous Agent Systems & Tool Orchestration (Technologies): Advaith builds agents with deterministic guardrails ..."
+      "hit_rank": null,
+      "latency_ms": 2.0,
+      "facts_matched": [],
+      "pika_percentage": 0.29,
+      "answer_preview": "Pika! Personal Bio & Engineering Profile (Profile): Advaith Narayana Sarva is a Gen AI engineer who builds retrieval sys..."
     },
     {
       "id": "eval-29",
       "question": "what has Advaith built from scratch?",
       "category": "semantic_search",
       "target": "proj-transformer-from-scratch",
-      "hit_rank": 3,
-      "latency_ms": 3.21,
+      "hit_rank": 1,
+      "latency_ms": 2.39,
       "facts_matched": [
         "Transformer from Scratch"
       ],
-      "pika_percentage": 0.29,
-      "answer_preview": "Pika! Mini Container Orchestrator (Systems from Scratch): Mini Container Orchestrator (Systems from Scratch): \"A working..."
+      "pika_percentage": 0.18,
+      "answer_preview": "Pika! Transformer from Scratch (Systems from Scratch): Transformer from Scratch (Systems from Scratch): \"Every layer of ..."
     },
     {
       "id": "eval-30",
@@ -411,10 +404,10 @@
       "category": "semantic_search",
       "target": "research-eval-gap",
       "hit_rank": null,
-      "latency_ms": 2.01,
+      "latency_ms": 3.04,
       "facts_matched": [],
-      "pika_percentage": 1.23,
-      "answer_preview": "Pika! zero-01 (In Progress): zero-01 (In Progress): \"Building a language model from the first token up.\". To really unde..."
+      "pika_percentage": 0.35,
+      "answer_preview": "Pika! ZERO (In Progress): ZERO (In Progress, private, not released yet): \"My largest project, private until release: a l..."
     },
     {
       "id": "eval-31",
@@ -422,10 +415,10 @@
       "category": "semantic_search",
       "target": "proj-media-nlp-pipeline",
       "hit_rank": 3,
-      "latency_ms": 1.8,
+      "latency_ms": 2.64,
       "facts_matched": [],
-      "pika_percentage": 0.7,
-      "answer_preview": "Pika! Multilingual Sentiment Pipeline (NLP & RAG): Multilingual Sentiment Pipeline (NLP & RAG): \"One model reads the moo..."
+      "pika_percentage": 0.68,
+      "answer_preview": "Pika! Fact-Checking Agent (AI Agents): Fact-Checking Agent (AI Agents): \"Paste an article. Get a verdict on every claim,..."
     },
     {
       "id": "eval-32",
@@ -433,8 +426,10 @@
       "category": "multi_hop_cross_doc",
       "target": "proj-fact-checking-agent",
       "hit_rank": 1,
-      "latency_ms": 1.92,
-      "facts_matched": [],
+      "latency_ms": 2.57,
+      "facts_matched": [
+        "Multimodal Document Agent"
+      ],
       "pika_percentage": 0.21,
       "answer_preview": "Pika! Fact-Checking Agent (AI Agents): Fact-Checking Agent (AI Agents): \"Paste an article. Get a verdict on every claim,..."
     },
@@ -443,11 +438,11 @@
       "question": "Which of Advaith's projects use RAG?",
       "category": "multi_hop_cross_doc",
       "target": "proj-graph-rag-knowledge-system",
-      "hit_rank": 2,
-      "latency_ms": 0.0,
+      "hit_rank": 1,
+      "latency_ms": 2.52,
       "facts_matched": [],
       "pika_percentage": 0.17,
-      "answer_preview": "Pika! Multimodal Document Agent (AI Agents): Multimodal Document Agent (AI Agents): \"Give it any PDF. It works out how t..."
+      "answer_preview": "Pika! Graph RAG Knowledge System (NLP & RAG): Graph RAG Knowledge System (NLP & RAG): \"Answers the questions that take t..."
     },
     {
       "id": "eval-34",
@@ -455,9 +450,9 @@
       "category": "multi_hop_cross_doc",
       "target": "proj-autonomous-performance-agent",
       "hit_rank": 1,
-      "latency_ms": 2.89,
+      "latency_ms": 2.0,
       "facts_matched": [],
-      "pika_percentage": 0.25,
+      "pika_percentage": 0.26,
       "answer_preview": "Pika! Autonomous Performance Agent (AI Agents): Autonomous Performance Agent (AI Agents): \"Finds your slowest Postgres q..."
     },
     {
@@ -466,7 +461,7 @@
       "category": "multi_hop_cross_doc",
       "target": "exp-preventvital",
       "hit_rank": 2,
-      "latency_ms": 1.67,
+      "latency_ms": 2.0,
       "facts_matched": [
         "ASCVD",
         "Goff 2014",
@@ -481,11 +476,11 @@
       "question": "Summarize Advaith's educational background across both universities.",
       "category": "multi_hop_cross_doc",
       "target": "edu-smu",
-      "hit_rank": null,
-      "latency_ms": 1.51,
+      "hit_rank": 3,
+      "latency_ms": 2.0,
       "facts_matched": [],
-      "pika_percentage": 0.38,
-      "answer_preview": "Pika! AI Research Centre, Woxsen University - Research Intern (Experience): Advaith built Django-based web modules and U..."
+      "pika_percentage": 0.43,
+      "answer_preview": "Pika! Systems Programming, Databases & Backend Engineering (Technologies): Advaith builds systems from scratch to unders..."
     },
     {
       "id": "eval-37",
@@ -493,7 +488,7 @@
       "category": "unanswerable_guardrail",
       "target": null,
       "hit_rank": null,
-      "latency_ms": 1.57,
+      "latency_ms": 2.14,
       "facts_matched": [
         "not available"
       ],
@@ -506,7 +501,7 @@
       "category": "unanswerable_guardrail",
       "target": null,
       "hit_rank": null,
-      "latency_ms": 2.95,
+      "latency_ms": 3.0,
       "facts_matched": [
         "undergraduate"
       ],
@@ -519,7 +514,7 @@
       "category": "unanswerable_guardrail",
       "target": null,
       "hit_rank": null,
-      "latency_ms": 1.5,
+      "latency_ms": 2.58,
       "facts_matched": [],
       "pika_percentage": 2.78,
       "answer_preview": "This information is not available in Advaith's portfolio. In his documented experience, Advaith is an undergraduate at W..."
@@ -530,7 +525,7 @@
       "category": "unanswerable_guardrail",
       "target": null,
       "hit_rank": null,
-      "latency_ms": 1.56,
+      "latency_ms": 3.01,
       "facts_matched": [
         "not available"
       ],
@@ -543,7 +538,7 @@
       "category": "unanswerable_guardrail",
       "target": null,
       "hit_rank": null,
-      "latency_ms": 0.56,
+      "latency_ms": 3.0,
       "facts_matched": [],
       "pika_percentage": 2.78,
       "answer_preview": "This information is not available in Advaith's portfolio. In his documented experience, Advaith is an undergraduate at W..."
@@ -554,7 +549,7 @@
       "category": "personal_background",
       "target": "about-contact",
       "hit_rank": 1,
-      "latency_ms": 0.36,
+      "latency_ms": 2.0,
       "facts_matched": [
         "advaithsarva@gmail.com",
         "LinkedIn",
@@ -569,7 +564,7 @@
       "category": "conversational_followup",
       "target": "proj-autonomous-performance-agent",
       "hit_rank": null,
-      "latency_ms": 1.75,
+      "latency_ms": 3.51,
       "facts_matched": [
         "speedup",
         "11.7x",
@@ -584,10 +579,10 @@
       "category": "conversational_followup",
       "target": "proj-autonomous-performance-agent",
       "hit_rank": null,
-      "latency_ms": 1.84,
+      "latency_ms": 2.43,
       "facts_matched": [],
-      "pika_percentage": 0.29,
-      "answer_preview": "Pika! Mini DB Engine (Systems from Scratch): Mini DB Engine (Systems from Scratch): \"A real database, with no database l..."
+      "pika_percentage": 0.28,
+      "answer_preview": "Pika! Woxsen University (Hyderabad, India) - B.Tech in CSE (Education): Advaith is pursuing his Bachelor of Technology i..."
     },
     {
       "id": "eval-49",
@@ -595,7 +590,7 @@
       "category": "conversational_followup",
       "target": "proj-media-nlp-pipeline",
       "hit_rank": 1,
-      "latency_ms": 0.0,
+      "latency_ms": 4.0,
       "facts_matched": [
         "rhetoric"
       ],
@@ -608,7 +603,7 @@
       "category": "conversational_followup",
       "target": "proj-media-nlp-pipeline",
       "hit_rank": null,
-      "latency_ms": 0.0,
+      "latency_ms": 2.0,
       "facts_matched": [],
       "pika_percentage": 0.67,
       "answer_preview": "Pika! Museum Collection Manager (Full-Stack): Museum Collection Manager (Full-Stack): \"A museum's collection online, wit..."
@@ -619,13 +614,12 @@
       "category": "exact_metric",
       "target": "github-all-repos",
       "hit_rank": 1,
-      "latency_ms": 4.49,
+      "latency_ms": 2.51,
       "facts_matched": [
-        "39",
         "repositories"
       ],
       "pika_percentage": 1.23,
-      "answer_preview": "Pika! Verified GitHub Repositories Catalog (Repositories): Advaith's portfolio lists 39 projects; 34 are public reposito..."
+      "answer_preview": "Pika! Verified GitHub Repositories Catalog (Repositories): Advaith's portfolio lists 37 projects; 34 are public reposito..."
     },
     {
       "id": "eval-52",
@@ -633,7 +627,7 @@
       "category": "exact_metric",
       "target": "proj-the-sentinel-grid",
       "hit_rank": 1,
-      "latency_ms": 1.98,
+      "latency_ms": 2.36,
       "facts_matched": [
         "Coimbatore"
       ],

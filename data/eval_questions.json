@@ -185,14 +185,14 @@
   {
     "id": "eval-17",
     "category": "project_retrieval",
-    "question": "What is the Zero Code Review Agent?",
+    "question": "What is ZERO, the private project?",
     "expected_facts": [
-      "review",
-      "static",
-      "AST",
-      "pull request"
+      "private",
+      "language model",
+      "from scratch",
+      "release"
     ],
-    "target_doc_id": "proj-zero-code-review"
+    "target_doc_id": "proj-zero"
   },
   {
     "id": "eval-18",

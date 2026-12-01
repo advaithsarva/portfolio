@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>zero-01 // Advaith Narayana Sarva</title>
-  <meta name="description" content="Building a language model from the first token up. To really understand LLMs, build one. Every piece will be written by hand and measured, starting with the tokenizer and training on Colab.">
+  <title>ZERO // Advaith Narayana Sarva</title>
+  <meta name="description" content="Building a language model from the first token up. Most AI work today starts from someone else&#x27;s model. ZERO starts from nothing: the tokenizer, the model, the training loop, inference, evaluation and the fine-tuning stages (SFT, DPO, GRPO) are all written and tested here. Before zero-01 is trained at full size, an architecture study rebuilds 20 lab designs at the same 150M size and trains them on the same data, so the results, not guesses, choose zero-01&#x27;s design.">
   <link rel="stylesheet" href="../style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -113,7 +113,7 @@
       </a>
       <nav class="nav-links">
         <a href="../index.html" class="nav-tab">HOME</a>
-        <a href="../projects.html" class="nav-tab">PROJECTS (39)</a>
+        <a href="../projects.html" class="nav-tab">PROJECTS (37)</a>
         <a href="../resume.html" class="nav-tab">RESUME</a>
         <a href="../index.html#terminal-section" class="nav-tab">TERMINAL</a>
         <a href="../index.html#contact" class="nav-tab">CONTACT</a>
@@ -128,7 +128,7 @@
 
   <main class="page-container" style="max-width: 1000px; margin: 0 auto; padding: 20px;">
     <div class="breadcrumbs">
-      <a href="../index.html">HOME</a> / <a href="../projects.html">PROJECTS</a> / <span>ZERO-01</span>
+      <a href="../index.html">HOME</a> / <a href="../projects.html">PROJECTS</a> / <span>ZERO</span>
     </div>
 
     <div class="project-header-box">
@@ -136,10 +136,10 @@
         <span class="badge-tag bg-blueprint text-white">IN PROGRESS</span>
         <div><span style="font-family:'IBM Plex Mono',monospace; font-size:0.75rem; padding:8px 14px; background:var(--bg-surface); border:2px solid var(--border-color); font-weight:700;">PRIVATE REPOSITORY</span></div>
       </div>
-      <h1 style="font-family:'Space Grotesk',sans-serif; font-size:2.4rem; font-weight:800; margin:16px 0 8px 0;">zero-01</h1>
-      <p style="font-size:1.15rem; font-style:italic; opacity:0.9; margin-bottom:18px;">"Building a language model from the first token up."</p>
+      <h1 style="font-family:'Space Grotesk',sans-serif; font-size:2.4rem; font-weight:800; margin:16px 0 8px 0;">ZERO</h1>
+      <p style="font-size:1.15rem; font-style:italic; opacity:0.9; margin-bottom:18px;">"My largest project, private until release: a language model built from the first token up."</p>
       
-      <div class="stats-strip"><div class="stat-tile"><div class="stat-tile-val">⚡</div><div class="stat-tile-label">Design stage</div></div><div class="stat-tile"><div class="stat-tile-val">⚡</div><div class="stat-tile-label">model size decided after a benchmark sweep</div></div></div>
+      <div class="stats-strip"><div class="stat-tile"><div class="stat-tile-val">⚡</div><div class="stat-tile-label">Private</div></div><div class="stat-tile"><div class="stat-tile-val">⚡</div><div class="stat-tile-label">pre-release</div></div><div class="stat-tile"><div class="stat-tile-val">⚡</div><div class="stat-tile-label">1,110 unit tests on the model code</div></div></div>
       
       <div style="margin-top: 18px;">
         <span style="font-family:'IBM Plex Mono',monospace; font-size:0.75rem; font-weight:700; color:var(--text-muted); display:block; margin-bottom:8px;">TECHNOLOGIES &amp; TOOLING:</span>
@@ -150,15 +150,13 @@
     <section class="detail-section">
       <h2>01 // THE PROBLEM &amp; THE ARCHITECTURE</h2>
       <p style="font-size:1.02rem; line-height:1.7; margin-bottom:16px;">
-        To really understand LLMs, build one. Every piece will be written by hand and measured, starting with the tokenizer and training on Colab.
+        Most AI work today starts from someone else&#x27;s model. ZERO starts from nothing: the tokenizer, the model, the training loop, inference, evaluation and the fine-tuning stages (SFT, DPO, GRPO) are all written and tested here. Before zero-01 is trained at full size, an architecture study rebuilds 20 lab designs at the same 150M size and trains them on the same data, so the results, not guesses, choose zero-01&#x27;s design.
       </p>
     </section>
 
     <section class="detail-section">
       <h2>02 // VERIFIED RESULTS &amp; WHAT I BUILT</h2>
-      <ul class="highlight-list">
-        
-      </ul>
+      <ul class="highlight-list"><li><strong>Why it matters:</strong> it&#x27;s how I learn what actually makes a language model work, by building each part and measuring it instead of calling an API.</li><li><strong>The whole pipeline runs under test:</strong> tokenizer to fine-tuning, with 1,110 unit tests passing.</li><li><strong>Design by experiment:</strong> 20 architectures, same size, same data, same budget, compared before committing to one.</li><li><strong>Built around the model:</strong> a synthetic reasoning-data generator with checked answers, a rule engine that reviews every commit, a coding-agent CLI and a desktop companion, all part of ZERO.</li></ul>
     </section>
 
     
@@ -167,13 +165,13 @@
       <h2>04 // HONEST ENGINEERING LIMITATIONS</h2>
       <div class="honest-box">
         <strong style="font-family:'IBM Plex Mono',monospace; font-size:0.85rem; display:block; margin-bottom:6px;">⚠️ TRANSPARENCY &amp; WHAT'S NEXT:</strong>
-        <p style="font-size:0.95rem; line-height:1.6; margin:0;">No code yet. Don't feature it until there's a trained checkpoint.</p>
+        <p style="font-size:0.95rem; line-height:1.6; margin:0;">Private and not released yet. The first GPU training runs are next, so there are no model results to show; I&#x27;ll publish them with the release.</p>
       </div>
     </section>
 
     <div class="nav-pager">
-      <a href="zero-cursor-agent.html" class="neo-btn btn-secondary">← Zero</a>
-      <a href="../projects.html" class="neo-btn btn-primary">ALL 39 PROJECTS ⊞</a>
+      <a href="superbrain-mcp.html" class="neo-btn btn-secondary">← Superbrain MCP</a>
+      <a href="../projects.html" class="neo-btn btn-primary">ALL 37 PROJECTS ⊞</a>
       <a href="eval-gap-research.html" class="neo-btn btn-secondary">Eval Gap Research →</a>
     </div>
   </main>
@@ -182,11 +180,11 @@
     <div class="footer-container">
       <div class="footer-left">
         <span class="footer-stamp">© 2026 ADVAITH NARAYANA SARVA</span>
-        <span class="footer-sub">39 Projects</span>
+        <span class="footer-sub">37 Projects</span>
       </div>
       <div class="footer-center">
         <a href="../index.html">HOME</a> · 
-        <a href="../projects.html">PROJECTS (39)</a> · 
+        <a href="../projects.html">PROJECTS (37)</a> · 
         <a href="../resume.html">RESUME</a> · 
         <a href="../index.html#terminal-section">TERMINAL</a> · 
         <a href="../index.html#contact">CONTACT</a>
