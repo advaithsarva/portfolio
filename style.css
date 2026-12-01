@@ -2103,3 +2103,60 @@ img {
     scroll-behavior: auto !important;
   }
 }
+
+/* Project-page header (projects/*.html): the broadsheet redesign dropped these classes. */
+.site-header {
+  border-bottom: 3px double var(--rule-color);
+  background-color: var(--bg-canvas);
+  margin-bottom: 12px;
+}
+.header-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--text-main);
+}
+.brand-title {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.site-header .nav-tab {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  color: var(--text-main);
+  padding: 3px 6px;
+  white-space: nowrap;
+}
+.site-header .nav-tab:hover {
+  color: var(--color-oxide);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.site-header .icon-btn {
+  background: transparent;
+  border: 1.5px solid var(--border-color);
+  padding: 4px 10px;
+  cursor: pointer;
+}
