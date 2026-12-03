@@ -62,7 +62,7 @@
   --border-subtle: #383228;      /* Hairline Partition */
   --rule-color: #4A4235;
 
-  --color-oxide: #C45A4C;        /* Illuminated Brick Accent */
+  --color-oxide: #DD7A6A;        /* Illuminated Brick Accent. Was #C45A4C (4.01:1 on --bg-surface); now 4.72:1 or more on every dark surface */
   --color-navy: #5B8A99;         /* Cyanotype Indigo */
   --color-blueprint: #7FAEC2;    /* Soft Slate Cyan */
   --color-moss: #8FD175;         /* Soft Phosphor Moss */
@@ -71,6 +71,20 @@
 
   --crt-bg: #060504;
   --crt-bezel: #14120E;
+}
+
+/* Dark mode: the lighter brick needs dark text when it becomes a hover fill
+   (white on #DD7A6A is 3.1:1; --bg-canvas on it is 6.2:1). */
+[data-theme="dark"] .cta-btn:hover,
+[data-theme="dark"] .detective-send-btn:hover,
+[data-theme="dark"] .btn-gh:hover {
+  color: var(--bg-canvas);
+}
+
+/* Visually hidden, still read by screen readers (labels for the search and chat inputs) */
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
 }
 
 /* --------------------------------------------------------------------------
@@ -1173,6 +1187,8 @@ img {
 
 .detective-chat-input {
   flex: 1;
+  width: 0;     /* with flex: 1 it still fills the row; without it the input's default
+  min-width: 0;    width (about 20 characters) held the column at 361px on 320px screens */
   font-family: var(--font-mono);
   font-size: 0.8rem;
   padding: 7px 10px;
@@ -1996,7 +2012,17 @@ img {
   }
 
   .masthead-title {
-    font-size: 2.2rem;
+    /* nowrap nameplate: scale with the viewport so it fits 320-390px phones
+       instead of pushing the page past the frame (was a fixed 2.2rem = 388px) */
+    font-size: min(2.2rem, 6.8vw);
+  }
+
+  .masthead-brand, .masthead-ear-center, .masthead-brand-link {
+    min-width: 0;
+  }
+
+  .masthead-title-row {
+    gap: 8px;
   }
 
   .newspaper-nav-inner {
